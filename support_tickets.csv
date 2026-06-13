@@ -1,0 +1,16 @@
+Ticket,Category,Priority
+Cannot login to my account,Account,High
+Forgot password and need reset,Account,Medium
+Payment failed during checkout,Billing,High
+Charged twice for my subscription,Billing,High
+Website is loading very slowly,Technical,Medium
+Application crashes on startup,Technical,High
+Need information about pricing plans,General,Low
+How can I update my profile,General,Low
+Refund not received yet,Billing,High
+Unable to access dashboard,Technical,High
+Account verification email not received,Account,Medium
+Need help understanding invoice,Billing,Medium
+Feature request for dark mode,General,Low
+Error message while uploading file,Technical,High
+How to change account details,Account,Low
